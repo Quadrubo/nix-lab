@@ -25,7 +25,7 @@ in
 
     webImage = mkOption {
       type = types.str;
-      default = "tombursch/kitchenowl-web:v0.8.1"; # renovate: docker
+      default = "tombursch/kitchenowl-web:v0.9.1"; # renovate: docker
     };
 
     backendImage = mkOption {
