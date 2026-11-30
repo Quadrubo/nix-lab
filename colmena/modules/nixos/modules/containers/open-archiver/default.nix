@@ -52,7 +52,7 @@ in
 
     meilisearchImage = mkOption {
       type = types.str;
-      default = "getmeili/meilisearch:v1.58.0"; # renovate: docker
+      default = "getmeili/meilisearch:v1.59.0"; # renovate: docker
     };
 
     appDataPath = mkOption {
