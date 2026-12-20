@@ -20,7 +20,7 @@ in
 
     image = mkOption {
       type = types.str;
-      default = "mauriceboe/trek:5.2.1"; # renovate: docker
+      default = "mauriceboe/trek:5.3.0"; # renovate: docker
     };
 
     domain = mkOption {
