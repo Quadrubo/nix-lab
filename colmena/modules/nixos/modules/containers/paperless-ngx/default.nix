@@ -44,7 +44,7 @@ let
 
         redisImage = mkOption {
           type = types.str;
-          default = "redis:8.12.0"; # renovate: docker
+          default = "redis:8.12.2"; # renovate: docker
         };
 
         scanImage = mkOption {
