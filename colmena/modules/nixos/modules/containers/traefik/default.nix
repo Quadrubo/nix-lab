@@ -125,7 +125,7 @@ in
 
       image = mkOption {
         type = types.str;
-        default = "traefik:v3.8.0"; # renovate: docker
+        default = "traefik:v3.8.3"; # renovate: docker
       };
 
       dnsChallenge = {
