@@ -20,7 +20,7 @@ in
 
     image = mkOption {
       type = types.str;
-      default = "ghcr.io/quadrubo/julweb:v1.1.9"; # renovate: docker
+      default = "ghcr.io/quadrubo/julweb:v1.1.11"; # renovate: docker
     };
 
     domain = mkOption {
