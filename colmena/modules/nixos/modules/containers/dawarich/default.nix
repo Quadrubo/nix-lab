@@ -54,7 +54,7 @@ in
 
     redisImage = mkOption {
       type = types.str;
-      default = "redis:8.12.0-alpine"; # renovate: docker
+      default = "redis:8.12.2-alpine"; # renovate: docker
     };
 
     domain = mkOption {
