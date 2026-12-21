@@ -20,7 +20,7 @@ in
 
     image = mkOption {
       type = types.str;
-      default = "vaultwarden/server:1.37.5"; # renovate: docker
+      default = "vaultwarden/server:1.38.0"; # renovate: docker
     };
 
     domain = mkOption {
