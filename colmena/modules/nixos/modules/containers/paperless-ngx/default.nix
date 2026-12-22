@@ -34,7 +34,7 @@ let
 
         appImage = mkOption {
           type = types.str;
-          default = "ghcr.io/paperless-ngx/paperless-ngx:3.5.1"; # renovate: docker
+          default = "ghcr.io/paperless-ngx/paperless-ngx:3.6.3"; # renovate: docker
         };
 
         dbImage = mkOption {
