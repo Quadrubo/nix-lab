@@ -25,12 +25,12 @@ in
 
     serverImage = mkOption {
       type = types.str;
-      default = "ghcr.io/immich-app/immich-server:v3.4.2"; # renovate: docker
+      default = "ghcr.io/immich-app/immich-server:v4.0.1"; # renovate: docker
     };
 
     machineLearningImage = mkOption {
       type = types.str;
-      default = "ghcr.io/immich-app/immich-machine-learning:v3.4.2"; # renovate: docker
+      default = "ghcr.io/immich-app/immich-machine-learning:v4.0.1"; # renovate: docker
     };
 
     redisImage = mkOption {
