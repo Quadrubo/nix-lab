@@ -15,7 +15,7 @@ in
 
     image = mkOption {
       type = types.str;
-      default = "codeberg.org/forgejo/forgejo:17.0.2"; # renovate: docker
+      default = "codeberg.org/forgejo/forgejo:17.0.5"; # renovate: docker
     };
 
     domain = mkOption {
