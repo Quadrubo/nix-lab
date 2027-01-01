@@ -49,7 +49,7 @@ let
 
         scanImage = mkOption {
           type = types.str;
-          default = "manuc66/node-hp-scan-to:1.11.1"; # renovate: docker
+          default = "manuc66/node-hp-scan-to:1.12.0"; # renovate: docker
         };
 
         appTitle = mkOption {
